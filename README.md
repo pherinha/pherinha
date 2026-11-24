@@ -1,4 +1,4 @@
-> A web é simples: inputs, texto, caixas e imagens. O resto é decisão.
+> A web é simples: inputs, texto, caixas e imagens. O resto é cabeça.
 
 ![Eleventy](https://img.shields.io/badge/Eleventy-18181b?style=flat-square&logo=eleventy&logoColor=ff2e88)
 ![HTML5](https://img.shields.io/badge/HTML5-18181b?style=flat-square&logo=html5&logoColor=ff2e88)
