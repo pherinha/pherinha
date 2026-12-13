@@ -1,4 +1,4 @@
-<img src="assets/banner.jpg" alt="" width="100%">
+<img src="assets/banner.webp" alt="" width="100%">
 
 > Inputs, texto, caixas e imagens. Sobra pensar.
 
